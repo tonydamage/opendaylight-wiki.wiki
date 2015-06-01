@@ -2,10 +2,10 @@ This repo is just WIP repository to ease migration of contents from Opendaylight
 to asciidoc format. Converted result should serve only as basis for asciidoc documentation
 in OpenDaylight Doc project.
 
-== Checkout-ing wiki using git
+## Checkout-ing wiki using git
 To get contents of wiki (which is stored at master branch) I use https://github.com/moy/Git-Mediawiki/wiki
 
-== Conversion to Asciidoc
+## Conversion to Asciidoc
 
 For initial conversion following snippet is used:
 
